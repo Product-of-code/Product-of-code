@@ -1,3 +1,5 @@
+![Luis Cruz developer portfolio, including real previews of SkillGap Studio and QuoteSite Studios](assets/portfolio-board.svg)
+
 # Hi, I'm Luis Cruz 👋
 
 **Web Developer · AI Applications · IT Support**  
