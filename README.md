@@ -19,6 +19,7 @@ I build lightweight, practical web applications and explore how AI can support s
 | **SkillGap Studio** | Browser-based Python practice, guided vs. independent attempts, feedback | [Live demo](https://product-of-code.github.io/skillgap-ai/) · [Code](https://github.com/Product-of-code/skillgap-ai) |
 | **QuoteSite Studios** | Responsive cleaning-business website demo with estimate calculator and inquiry form | [Live demo](https://quotesite-studios.jubilantbasil128.chatgpt.site/) |
 | **X-Ray Studio** | Interactive browser graphics and animation experiments | [Code](https://github.com/Product-of-code/xray-studio-live) |
+| **Schedule & Activity Log** | Responsive daily tasks, weekly calendar, notes, and local browser storage | [Live demo](https://product-of-code.github.io/schedule-app/) · [Code](https://github.com/Product-of-code/schedule-app) |
 | **Finance Insights** | Financial news sentiment analysis and language-model prototype | [Code](https://github.com/Product-of-code/finance-insights) |
 | **Total Recall AI** | Chrome extension prototype for saving and searching notes and source links | Prototype in development |
 
